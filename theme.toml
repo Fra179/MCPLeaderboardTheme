@@ -1,0 +1,4 @@
+name = "MCPLeaderboardTheme"
+description = "Shared Hugo theme for course leaderboard websites"
+homepage = "https://github.com/Fra179/MCPLeaderboardTheme"
+min_version = "0.140.0"
